@@ -6,7 +6,7 @@ bskyrb is a Ruby gem for interacting with the BlueSky/ATProto API.
 
 - Create sessions with a username and password, and perform authenticated requests to the PDS server.
 - Resolve handles to retrieve DIDs (Decentralized Identifiers) of users.
-- Create records (posts, follows) and upload blobs to the Bsky repo.
+- Create records (posts, follows) and upload blobs to your ATProto repo. (Note that uploading blobs is kinda useless rn) 
 - Retrieve posts from user feeds, timelines, and specific post threads.
 
 ## Installation
